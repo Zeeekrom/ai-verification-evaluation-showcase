@@ -2,16 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Shovels for the gold rush**
+**Shovels for the gold rush — acting as auditor and detective across technical inspection, go-to-market support and anti-extraction defenses**
 
 ## The idea
 
-Many people are building applications with AI. I want to build the tools that check them: AI used to verify what AI made, and ways to evaluate how people use it.
+Plenty of people are shipping products built with AI, but building something quickly is very different from trusting it, taking it to market and defending it against extraction. Keeping its core identity as verification and evaluation tooling, T3 focuses on three auditor-and-detective tracks:
 
-- **Technical:** use specifications, tests, call records and final state to check code and agent actions. For example, after approval, was only the intended record changed?
-- **Non-technical:** see whether a team is ready. Who is responsible, who reviews exceptions, and what evidence is still missing before going live?
+1. **Technical inspection & verification (built for non-technical builders and buyers):** evaluate software produced by external developers or AI coding agents on behalf of people who do not read code — checking real functional completeness, performance behaviour, edge-case stability and regression boundaries, and turning deep checks into plain, evidence-backed sign-off verdicts.
+2. **Go-to-market & analytics evaluation (built for technical teams):** help engineers and technical founders who can ship code but lack commercial tooling by providing AI-assisted evaluation and workflows for **market research, data analytics and marketing/launch messaging**.
+3. **Adversarial auditing & defense checks (anti-reverse-engineering, anti-distillation & anti-scraping):** test public apps, APIs, prompts and published assets like a detective to verify resistance against reverse engineering, model/prompt distillation and automated scraping.
 
-Every finding must point to evidence; where there is none, it says `"cannot tell yet"`.
+Every conclusion must point to concrete evidence; where none exists, the verdict stays `"cannot tell yet"`.
 
 ## Verified baseline (P9)
 

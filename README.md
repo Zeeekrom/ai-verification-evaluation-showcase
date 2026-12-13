@@ -26,9 +26,9 @@ Before building standalone tools, the independent testing workflow was proved on
 
 The first standalone prototype (`delivery_audit`, source kept private for now) turns engineering checks into a plain-language **traffic-light sign-off report** (`ACCEPT` / `CONDITIONAL` / `REJECT`) for non-technical buyers and reviewers:
 
-- **Five inspection dimensions**: delivery hygiene, fake-test detection, source code risk scan, independent local test execution, and optional live endpoint probing.
-- **Self-tests**: 4 unit tests passed, covering synthetic failure traps and clean passing baselines.
-- **Live trial on P9**: rated `CONDITIONAL` — independently re-ran `103` tests (`0` failures in `21.56s`), audited `83` test functions (`193` assertions, `0` trivial/empty/skipped tests), discovered `21` OpenAPI endpoints and probed `4` endpoints under concurrency (`GET /health` P95 `25.79 ms`, `468.9 req/s`; `3/3` malformed/404 boundary probes returned `404`/`422` without traceback leaks), while surfacing `5` actionable warnings (missing root `README` in the test copy and `4` leftover `TODO` markers).
+- **What it checks**: the delivery, the tests, the source code and the endpoints.
+- **Self-tests**: 4 unit tests passed.
+- **Live trial on P9**: rated `CONDITIONAL` — independently re-ran `103` tests, found no fake tests and no traceback leaks from the endpoints, and surfaced `5` actionable warnings.
 
 ## Status
 

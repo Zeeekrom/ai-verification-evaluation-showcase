@@ -4,6 +4,8 @@
 
 **Shovels for the gold rush — verification and evaluation tooling**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t3/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 Plenty of people are shipping products built with AI, but building something quickly is very different from trusting it. T3 builds verification and evaluation tooling:
